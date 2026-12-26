@@ -51,10 +51,11 @@ download
 
 future
 
-- all .ignore file
+- add .ignore file
 - the paths that are found in .ignore should be ignored
 - purge orphans in S3 as a separate command
 - store metadata encrypted too
-- think about some protection mechanism to avoid removing all the files from the cloud by mistake
+- think about some protection mechanism to avoid removing all the files from the cloud by mistake V
+    - added SKYBOX_LOCKED flag to disable backup for a given device V
 
 bugs and tests

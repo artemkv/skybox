@@ -64,6 +64,7 @@ SKYBOX_FOLDER=<path to local folder>
 SKYBOX_BUCKET=<bucket name>
 SKYBOX_DEVICEID=<unique device id>
 SKYBOX_SECRET=<secret, long string of text>
+SKYBOX_LOCKED=<disables backup, boolean>
 
 AWS_REGION=<us-east-1>
 AWS_ACCESS_KEY_ID=<access_key>

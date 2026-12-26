@@ -43,6 +43,7 @@ func main() {
 	bucket := GetMandatoryString("SKYBOX_BUCKET")
 	deviceId := GetMandatoryString("SKYBOX_DEVICEID")
 	secret := GetMandatoryString("SKYBOX_SECRET")
+	locked := GetBoolean("SKYBOX_LOCKED")
 
 	// get all encryption related stuff
 	// TODO: should be random and be stored on the account
@@ -53,6 +54,11 @@ func main() {
 	}
 
 	if mode == ModeBackup {
+		if locked {
+			fmt.Println("Folder is locked, backup cancelled")
+			return
+		}
+
 		// backup
 		fmt.Println("Starting backup")
 		local, cloud, err := Backup(folder, bucket, deviceId, masterKey)
